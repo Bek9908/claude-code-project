@@ -1,0 +1,15 @@
+# build output and rendered videos
+out/
+*.mp4
+*.flv
+*.tar.gz
+__pycache__/
+*.pyc
+# downloaded models and emoji (re-fetched on setup, see README)
+tts/
+noto/
+assets/e2/
+assets/e3/
+# secrets
+.env
+*.key
